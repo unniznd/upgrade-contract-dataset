@@ -1,0 +1,5 @@
+{
+  "contract": "ConfigV2",
+  "message": "Access to 'setFeeRate' expanded from admin-only to admin-or-operator; the permission set is no longer monotonically restricted.",
+  "severity": "Medium"
+}

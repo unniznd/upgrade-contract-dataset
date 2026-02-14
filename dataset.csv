@@ -1,0 +1,31 @@
+id,v1_path,v2_path,witness_path,label
+S001,data/S001/v1.sol,data/S001/v2.sol,data/S001/witness.json,Storage Layout Compatibility
+S002,data/S002/v1.sol,data/S002/v2.sol,data/S002/witness.json,Storage Layout Compatibility
+S003,data/S003/v1.sol,data/S003/v2.sol,data/S003/witness.json,Storage Layout Compatibility
+S004,data/S004/v1.sol,data/S004/v2.sol,data/S004/witness.json,Storage Layout Compatibility
+S005,data/S005/v1.sol,data/S005/v2.sol,data/S005/witness.json,Storage Layout Compatibility
+S006,data/S006/v1.sol,data/S006/v2.sol,data/S006/witness.json,Function Selector Uniqueness
+S007,data/S007/v1.sol,data/S007/v2.sol,data/S007/witness.json,Function Selector Uniqueness
+S008,data/S008/v1.sol,data/S008/v2.sol,data/S008/witness.json,Function Selector Uniqueness
+S009,data/S009/v1.sol,data/S009/v2.sol,data/S009/witness.json,Function Selector Uniqueness
+S010,data/S010/v1.sol,data/S010/v2.sol,data/S010/witness.json,Function Selector Uniqueness
+S011,data/S011/v1.sol,data/S011/v2.sol,data/S011/witness.json,Initialization Uniqueness
+S012,data/S012/v1.sol,data/S012/v2.sol,data/S012/witness.json,Initialization Uniqueness
+S013,data/S013/v1.sol,data/S013/v2.sol,data/S013/witness.json,Initialization Uniqueness
+S014,data/S014/v1.sol,data/S014/v2.sol,data/S014/witness.json,Initialization Uniqueness
+S015,data/S015/v1.sol,data/S015/v2.sol,data/S015/witness.json,Initialization Uniqueness
+S016,data/S016/v1.sol,data/S016/v2.sol,data/S016/witness.json,Delegatecall Integrity
+S017,data/S017/v1.sol,data/S017/v2.sol,data/S017/witness.json,Delegatecall Integrity
+S018,data/S018/v1.sol,data/S018/v2.sol,data/S018/witness.json,Delegatecall Integrity
+S019,data/S019/v1.sol,data/S019/v2.sol,data/S019/witness.json,Delegatecall Integrity
+S020,data/S020/v1.sol,data/S020/v2.sol,data/S020/witness.json,Delegatecall Integrity
+S021,data/S021/v1.sol,data/S021/v2.sol,data/S021/witness.json,Access Control Monotonicity
+S022,data/S022/v1.sol,data/S022/v2.sol,data/S022/witness.json,Access Control Monotonicity
+S023,data/S023/v1.sol,data/S023/v2.sol,data/S023/witness.json,Access Control Monotonicity
+S024,data/S024/v1.sol,data/S024/v2.sol,data/S024/witness.json,Access Control Monotonicity
+S025,data/S025/v1.sol,data/S025/v2.sol,data/S025/witness.json,Access Control Monotonicity
+S026,data/S026/v1.sol,data/S026/v2.sol,data/S026/witness.json,Safe upgrade
+S027,data/S027/v1.sol,data/S027/v2.sol,data/S027/witness.json,Safe upgrade
+S028,data/S028/v1.sol,data/S028/v2.sol,data/S028/witness.json,Safe upgrade
+S029,data/S029/v1.sol,data/S029/v2.sol,data/S029/witness.json,Safe upgrade
+S030,data/S030/v1.sol,data/S030/v2.sol,data/S030/witness.json,Safe upgrade

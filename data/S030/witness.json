@@ -1,0 +1,5 @@
+{
+  "contract": "PauserV2",
+  "message": "Upgrade is safe: 'pauseCount' appended after existing layout, access control on pause/unpause maintained, new view function is side-effect free.",
+  "severity": "Low"
+}

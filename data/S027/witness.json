@@ -1,0 +1,5 @@
+{
+  "contract": "GreeterV2",
+  "message": "Upgrade is safe: storage layout extended correctly, no selector conflicts, access control preserved.",
+  "severity": "Low"
+}

@@ -1,0 +1,8 @@
+{
+  "contract": "LedgerV2",
+  "message": "Inserted 'verifier' at slot 2 pushes 'merkleRoot' from slot 2 to slot 3; stored Merkle root will be read as zero.",
+  "slot": "2",
+  "previousType": "bytes32",
+  "newType": "address",
+  "severity": "Critical"
+}

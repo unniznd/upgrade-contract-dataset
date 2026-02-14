@@ -1,0 +1,8 @@
+{
+  "contract": "StakingV2",
+  "message": "Variables 'rewardRate' and 'totalStaked' swapped order; slot 1 now reads totalStaked as rewardRate and vice versa.",
+  "slot": "1",
+  "previousType": "uint256",
+  "newType": "uint256",
+  "severity": "High"
+}

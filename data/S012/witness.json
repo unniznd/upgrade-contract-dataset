@@ -1,0 +1,5 @@
+{
+  "contract": "BridgeV2",
+  "message": "Function 'initializeV2' has no guard preventing re-initialization; an attacker can call it to replace the relayer and steal bridged funds.",
+  "severity": "Critical"
+}

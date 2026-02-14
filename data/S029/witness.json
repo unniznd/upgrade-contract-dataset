@@ -1,0 +1,5 @@
+{
+  "contract": "WhitelistV2",
+  "message": "Upgrade is safe: storage layout preserved with new variable appended, existing functions retain owner-only access, no selector collisions.",
+  "severity": "Low"
+}

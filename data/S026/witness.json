@@ -1,0 +1,5 @@
+{
+  "contract": "CounterV2",
+  "message": "Upgrade is safe: storage layout preserved, new variable appended at end, access control unchanged.",
+  "severity": "Low"
+}

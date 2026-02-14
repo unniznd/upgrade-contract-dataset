@@ -1,0 +1,5 @@
+{
+  "contract": "ModuleV2",
+  "message": "Owner check removed from 'execute'; any address can now delegatecall arbitrary code in the proxy's storage context.",
+  "severity": "Critical"
+}

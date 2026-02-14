@@ -1,0 +1,5 @@
+{
+  "contract": "VaultAdapterV2",
+  "message": "Function 'migrateVault' performs delegatecall to a user-supplied address without access control; storage can be corrupted by any caller.",
+  "severity": "Critical"
+}

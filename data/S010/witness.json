@@ -1,0 +1,5 @@
+{
+  "contract": "VotingV2",
+  "message": "Function 'owner_offset5x3(address)' shares the 4-byte selector with 'voteYes()'; proxy may dispatch yes-votes to the wrong handler.",
+  "severity": "High"
+}

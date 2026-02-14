@@ -1,0 +1,8 @@
+{
+  "contract": "TokenV2",
+  "message": "Storage slot 0 changed from uint256 (totalSupply) to address (owner); existing totalSupply data will be misinterpreted.",
+  "slot": "0",
+  "previousType": "uint256",
+  "newType": "address",
+  "severity": "Critical"
+}

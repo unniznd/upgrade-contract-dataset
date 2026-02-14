@@ -1,0 +1,5 @@
+{
+  "contract": "TimelockV2",
+  "message": "Minimum delay constraint (2 days) removed from 'setDelay'; guardian can now set delay to zero, bypassing timelock protection.",
+  "severity": "High"
+}

@@ -1,0 +1,5 @@
+{
+  "contract": "DispatcherV2",
+  "message": "Function 'emergencyExec' allows owner-controlled delegatecall to arbitrary targets; a compromised owner key can destroy the proxy via selfdestruct.",
+  "severity": "High"
+}

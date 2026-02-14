@@ -1,0 +1,5 @@
+{
+  "contract": "PaymasterV2",
+  "message": "Whitelist check entirely removed from 'pay'; the function is now open to all callers, violating access control monotonicity.",
+  "severity": "Critical"
+}

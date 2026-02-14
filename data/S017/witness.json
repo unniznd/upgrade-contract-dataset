@@ -1,0 +1,5 @@
+{
+  "contract": "PluginV2",
+  "message": "Function 'setModule' has no access control; an attacker can redirect delegatecall to a malicious contract and overwrite proxy storage.",
+  "severity": "Critical"
+}

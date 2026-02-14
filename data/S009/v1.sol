@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+contract GovernorV1 {
+    mapping(uint256 => bool) public executed;
+
+    function execute(uint256 proposalId) external {
+        require(!executed[proposalId], "already executed");
+        executed[proposalId] = true;
+    }
+}

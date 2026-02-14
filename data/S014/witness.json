@@ -1,0 +1,5 @@
+{
+  "contract": "EscrowV2",
+  "message": "Function 'configure' acts as an unguarded secondary initializer; any caller can set disputeWindow at any time, bypassing intended one-time setup.",
+  "severity": "High"
+}

@@ -1,0 +1,5 @@
+{
+  "contract": "MultiSigV2",
+  "message": "Function 'reinitialize' replaces the entire signer set without ownership checks; the first caller after upgrade can seize the multisig.",
+  "severity": "Critical"
+}

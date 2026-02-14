@@ -1,0 +1,5 @@
+{
+  "contract": "GovernorV2",
+  "message": "Selector 0xfe0d94c1 of 'gasprice_bit_ether(int128)' collides with 'execute(uint256)'; governance proposals may be silently mis-routed.",
+  "severity": "High"
+}

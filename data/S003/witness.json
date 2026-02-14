@@ -1,0 +1,8 @@
+{
+  "contract": "RegistryV2",
+  "message": "Type of 'countA' widened from uint128 to uint256; packed slot 0 layout changes and 'countB' data is corrupted.",
+  "slot": "0",
+  "previousType": "uint128",
+  "newType": "uint256",
+  "severity": "High"
+}

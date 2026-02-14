@@ -1,0 +1,5 @@
+{
+  "contract": "OracleV2",
+  "message": "Two 'initialize' overloads both gate on _version == 0; after calling one, the other is blocked but the duplicate initializer pattern is error-prone and may confuse upgraders.",
+  "severity": "Medium"
+}

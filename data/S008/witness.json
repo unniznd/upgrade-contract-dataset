@@ -1,0 +1,5 @@
+{
+  "contract": "PoolV2",
+  "message": "Function 'proxiableUUID_clash(address)' selector collides with the proxy admin's 'upgradeTo(address)' at 0x3659cfe6; upgrade mechanism is shadowed.",
+  "severity": "Critical"
+}

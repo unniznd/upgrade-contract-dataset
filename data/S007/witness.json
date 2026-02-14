@@ -1,0 +1,5 @@
+{
+  "contract": "AuctionV2",
+  "message": "Selector collision detected: 'clash_x0(uint256)' shares selector 0x1998aeef with 'bid()'; calls to bid() may be routed incorrectly.",
+  "severity": "High"
+}

@@ -1,0 +1,5 @@
+{
+  "contract": "WalletV2",
+  "message": "Function selector 0xa9059cbb for 'transfer_bytrz(address,uint256)' collides with 'transfer(address,uint256)'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

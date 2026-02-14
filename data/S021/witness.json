@@ -1,0 +1,5 @@
+{
+  "contract": "FundV2",
+  "message": "Access modifier 'onlyManager' removed from 'invest'; function is now callable by any address, breaking access control monotonicity.",
+  "severity": "Critical"
+}

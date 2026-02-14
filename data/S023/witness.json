@@ -1,0 +1,5 @@
+{
+  "contract": "MinterV2",
+  "message": "Owner check removed from 'addMinter'; anyone can grant themselves minter privileges, violating access control monotonicity.",
+  "severity": "Critical"
+}

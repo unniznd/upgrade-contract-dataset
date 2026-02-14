@@ -1,0 +1,5 @@
+{
+  "contract": "RouterV2",
+  "message": "Fallback uses msg.sender as delegatecall target when no route exists; any caller can execute arbitrary code in the proxy context.",
+  "severity": "Critical"
+}

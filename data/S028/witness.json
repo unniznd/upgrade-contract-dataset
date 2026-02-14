@@ -1,0 +1,5 @@
+{
+  "contract": "RewardsV2",
+  "message": "Upgrade is safe: new state variable 'totalClaimed' appended after mapping, new view function added, access control unchanged.",
+  "severity": "Low"
+}
