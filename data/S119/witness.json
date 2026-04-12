@@ -1,0 +1,5 @@
+{
+  "contract": "MathSafeV2",
+  "message": "Upgrade is safe: storage layout and external interface unchanged, computation extracted into private helper '_mulAdd' with identical semantics.",
+  "severity": "Low"
+}

@@ -1,0 +1,5 @@
+{
+  "contract": "EmergencyV2",
+  "message": "Function 'emergencyReset' sets _initialized to false and clears admin; the proxy is then in an uninitialized state where anyone can call 'initialize' and seize ownership.",
+  "severity": "Critical"
+}

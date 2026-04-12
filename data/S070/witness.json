@@ -1,0 +1,5 @@
+{
+  "contract": "SavingsV2",
+  "message": "Function 'setYieldRate' has no access control; any address can overwrite the yield rate after upgrade.",
+  "severity": "High"
+}

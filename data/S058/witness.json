@@ -1,0 +1,5 @@
+{
+  "contract": "BatcherV2",
+  "message": "Function selector 0x88d695b2 for 'batchTransfer_yzabc' collides with 'batchTransfer'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

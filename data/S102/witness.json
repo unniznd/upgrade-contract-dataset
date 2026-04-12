@@ -1,0 +1,5 @@
+{
+  "contract": "EmergencyStopV2",
+  "message": "'onlyGuardian' modifier removed from 'stop'; any address can halt the protocol, enabling griefing via denial of service.",
+  "severity": "High"
+}

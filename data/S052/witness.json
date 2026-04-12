@@ -1,0 +1,5 @@
+{
+  "contract": "MinterV2",
+  "message": "Function selector 0x40c10f19 for 'mint_uvwxy' collides with 'mint'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

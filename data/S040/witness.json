@@ -1,0 +1,8 @@
+{
+  "contract": "SplitV2",
+  "message": "Storage slot 0 type changed from address (treasury) to uint128 (treasuryHigh); address data packed into 20 bytes will be misinterpreted as uint128.",
+  "slot": "0",
+  "previousType": "address",
+  "newType": "uint128",
+  "severity": "Critical"
+}

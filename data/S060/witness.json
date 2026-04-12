@@ -1,0 +1,5 @@
+{
+  "contract": "HarvesterV2",
+  "message": "Function selector 0x4641257d for 'harvest_ijklm' collides with 'harvest'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

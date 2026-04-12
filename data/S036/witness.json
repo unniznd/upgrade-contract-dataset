@@ -1,0 +1,8 @@
+{
+  "contract": "BalanceV2",
+  "message": "Storage slot 0 type changed from uint256 to int256; existing unsigned balance values will be reinterpreted as signed, corrupting large balances.",
+  "slot": "0",
+  "previousType": "uint256",
+  "newType": "int256",
+  "severity": "Critical"
+}

@@ -1,0 +1,5 @@
+{
+  "contract": "LiquidationV2",
+  "message": "Manager check removed from 'liquidate'; any address can trigger liquidation of any borrower, enabling griefing attacks.",
+  "severity": "Critical"
+}

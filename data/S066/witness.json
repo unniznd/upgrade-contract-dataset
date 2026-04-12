@@ -1,0 +1,5 @@
+{
+  "contract": "MarketV2",
+  "message": "Function 'initializeV2' has no initialization guard; it can be called repeatedly to overwrite the feeCollector address.",
+  "severity": "Critical"
+}

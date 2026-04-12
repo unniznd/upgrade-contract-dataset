@@ -1,0 +1,5 @@
+{
+  "contract": "SelfDestructV2",
+  "message": "Blocked-selector list removed from 'execute'; if the implementation contains a selfdestruct path, the owner can now trigger it via delegatecall and destroy the proxy.",
+  "severity": "Critical"
+}

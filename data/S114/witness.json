@@ -1,0 +1,5 @@
+{
+  "contract": "FactorySafeV2",
+  "message": "Upgrade is safe: storage layout preserved (immutables do not occupy storage slots), new immutable 'feeReceiver' added with no changes to existing functions.",
+  "severity": "Low"
+}

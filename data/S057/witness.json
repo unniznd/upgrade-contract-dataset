@@ -1,0 +1,5 @@
+{
+  "contract": "FeeSetV2",
+  "message": "Function selector 0x69fe0e2d for 'setFee_tuvwx' collides with 'setFee'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

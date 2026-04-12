@@ -1,0 +1,5 @@
+{
+  "contract": "ClaimerV2",
+  "message": "Function selector 0x1e83409a for 'claim_efghi' collides with 'claim'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

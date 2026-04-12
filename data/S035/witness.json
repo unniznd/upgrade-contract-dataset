@@ -1,0 +1,8 @@
+{
+  "contract": "MetadataV2",
+  "message": "Storage slot 0 type changed from string to bytes32; dynamic string encoding is incompatible with fixed bytes32 layout.",
+  "slot": "0",
+  "previousType": "string",
+  "newType": "bytes32",
+  "severity": "Critical"
+}

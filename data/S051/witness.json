@@ -1,0 +1,5 @@
+{
+  "contract": "PauserV2",
+  "message": "Function selector 0x8456cb59 for 'pause_pqrst' collides with 'pause'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

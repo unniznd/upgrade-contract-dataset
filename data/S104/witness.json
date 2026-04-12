@@ -1,0 +1,5 @@
+{
+  "contract": "RateLimitedV2",
+  "message": "Rate limiter (COOLDOWN and MAX_TRANSFER) removed from 'transfer'; users can now drain their balances in a single block without restriction.",
+  "severity": "High"
+}

@@ -1,0 +1,5 @@
+{
+  "contract": "LendingV2",
+  "message": "Function 'setConfig' has no access control; any address can overwrite collateralRatio and liquidationBonus after upgrade.",
+  "severity": "Critical"
+}

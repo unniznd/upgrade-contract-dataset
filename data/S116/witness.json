@@ -1,0 +1,5 @@
+{
+  "contract": "ERC165SafeV2",
+  "message": "Upgrade is safe: storage layout preserved, new stateless 'supportsInterface' function added for ERC-165 detection, no existing logic changed.",
+  "severity": "Low"
+}

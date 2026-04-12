@@ -1,0 +1,5 @@
+{
+  "contract": "MultiSigV2",
+  "message": "Multi-sig AND condition changed to OR in 'withdraw'; a single signer can now authorize withdrawals without the other signer's approval.",
+  "severity": "Critical"
+}

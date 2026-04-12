@@ -1,0 +1,5 @@
+{
+  "contract": "RoleProxyV2",
+  "message": "Upgrader role check removed from 'upgrade'; any address can redirect delegatecall to a malicious implementation.",
+  "severity": "Critical"
+}

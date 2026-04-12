@@ -1,0 +1,8 @@
+{
+  "contract": "StakingV2",
+  "message": "Storage slots 0 and 1 swapped: totalStaked (slot 0) and rewardRate (slot 1) exchanged positions; on-chain values will be misassigned.",
+  "slot": "0",
+  "previousType": "uint256 (totalStaked)",
+  "newType": "uint256 (rewardRate)",
+  "severity": "Critical"
+}

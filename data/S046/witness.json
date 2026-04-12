@@ -1,0 +1,5 @@
+{
+  "contract": "ExecutorV2",
+  "message": "Function selector 0x1cff79cd for 'execute_mcjkg' collides with 'execute'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

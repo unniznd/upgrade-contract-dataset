@@ -1,0 +1,5 @@
+{
+  "contract": "PausedTransferV2",
+  "message": "'whenNotPaused' modifier removed from 'transfer'; transfers can no longer be halted in an emergency.",
+  "severity": "High"
+}

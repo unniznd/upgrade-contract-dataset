@@ -1,0 +1,5 @@
+{
+  "contract": "SecureProxyV2",
+  "message": "Owner check removed from fallback; any address can now trigger delegatecall into the implementation, executing arbitrary logic in the proxy's storage context.",
+  "severity": "Critical"
+}

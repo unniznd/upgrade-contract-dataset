@@ -1,0 +1,5 @@
+{
+  "contract": "DepositorV2",
+  "message": "Function selector 0xd0e30db0 for 'deposit_zabcd' collides with 'deposit'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

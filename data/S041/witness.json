@@ -1,0 +1,8 @@
+{
+  "contract": "PoolV2",
+  "message": "Storage slot 0 removed (totalLiquidity); reserveA shifts from slot 1 to slot 0, reserveB from slot 2 to slot 1; on-chain reserve values will be corrupted.",
+  "slot": "0",
+  "previousType": "uint256 (totalLiquidity)",
+  "newType": "uint256 (reserveA)",
+  "severity": "Critical"
+}

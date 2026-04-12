@@ -1,0 +1,5 @@
+{
+  "contract": "LibProxyV2",
+  "message": "'setLib' has no access control, allowing any address to redirect delegatecall from a trusted immutable library to an arbitrary contract.",
+  "severity": "Critical"
+}

@@ -1,0 +1,5 @@
+{
+  "contract": "RouterV2",
+  "message": "Function 'reset' sets _initialized to false, allowing 'initialize' to be called again and overwrite factory and weth addresses.",
+  "severity": "Critical"
+}

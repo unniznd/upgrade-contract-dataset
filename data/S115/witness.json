@@ -1,0 +1,5 @@
+{
+  "contract": "ErrorMsgV2",
+  "message": "Upgrade is safe: storage layout and access control logic unchanged, only error message strings updated for clarity.",
+  "severity": "Low"
+}

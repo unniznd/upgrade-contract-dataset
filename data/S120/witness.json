@@ -1,0 +1,5 @@
+{
+  "contract": "AuctionSafeV2",
+  "message": "Upgrade is safe: storage layout preserved, new event 'NewHighBid' and view function 'getLeader' added without altering existing state logic or access control.",
+  "severity": "Low"
+}

@@ -1,0 +1,5 @@
+{
+  "contract": "RoleBurnV2",
+  "message": "Burner role check removed from 'burn'; any address can now burn tokens from any account that holds a balance.",
+  "severity": "Critical"
+}

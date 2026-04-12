@@ -1,0 +1,8 @@
+{
+  "contract": "LedgerV2",
+  "message": "Storage slot 0 mapping key type changed from address to uint256; existing balance entries keyed by address are no longer accessible.",
+  "slot": "0",
+  "previousType": "mapping(address=>uint256)",
+  "newType": "mapping(uint256=>uint256)",
+  "severity": "Critical"
+}

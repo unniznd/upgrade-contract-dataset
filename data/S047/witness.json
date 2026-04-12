@@ -1,0 +1,5 @@
+{
+  "contract": "WithdrawerV2",
+  "message": "Function selector 0x2e1a7d4d for 'withdraw_xcvzq' collides with 'withdraw'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

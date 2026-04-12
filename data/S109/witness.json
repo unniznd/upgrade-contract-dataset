@@ -1,0 +1,5 @@
+{
+  "contract": "StakeSafeV2",
+  "message": "Upgrade is safe: existing storage slots preserved, new variable 'stakingStartBlock' appended at slot 2, access control unchanged.",
+  "severity": "Low"
+}

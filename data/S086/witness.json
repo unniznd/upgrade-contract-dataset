@@ -1,0 +1,5 @@
+{
+  "contract": "BatchExecV2",
+  "message": "MAX_CALLS bound removed from 'batchExecute'; owner can submit an unbounded array of delegatecalls, enabling DoS via gas exhaustion or repeated state manipulation.",
+  "severity": "High"
+}

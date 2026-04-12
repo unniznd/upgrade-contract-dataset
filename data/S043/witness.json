@@ -1,0 +1,8 @@
+{
+  "contract": "TimelockV2",
+  "message": "Storage slot 0 type changed from uint256 (delay) to bool (enabled); any non-zero delay value will be misread as 'true', silently enabling execution.",
+  "slot": "0",
+  "previousType": "uint256",
+  "newType": "bool",
+  "severity": "Critical"
+}

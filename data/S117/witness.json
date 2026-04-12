@@ -1,0 +1,5 @@
+{
+  "contract": "ConstantSafeV2",
+  "message": "Upgrade is safe: storage layout unchanged (constants do not occupy storage), new MAX_FEE constant added with a stricter check that reduces, not expands, allowed fee values.",
+  "severity": "Low"
+}

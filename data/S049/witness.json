@@ -1,0 +1,5 @@
+{
+  "contract": "ApproverV2",
+  "message": "Function selector 0x095ea7b3 for 'approve_fghij' collides with 'approve'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

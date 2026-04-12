@@ -1,0 +1,5 @@
+{
+  "contract": "TimelockProxyV2",
+  "message": "Timelock delay removed from upgrade path; owner can now instantly swap implementation without the 2-day community review window.",
+  "severity": "High"
+}

@@ -1,0 +1,5 @@
+{
+  "contract": "PoolInitV2",
+  "message": "Function 'initialize' has no initialization guard; '_initialized' flag was removed, allowing repeated calls that overwrite admin and feeRate.",
+  "severity": "Critical"
+}

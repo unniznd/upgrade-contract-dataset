@@ -1,0 +1,5 @@
+{
+  "contract": "VestingV2",
+  "message": "Function 'initializeV2' checks '!_initialized' (the V1 flag, always true after V1 init) instead of '!_initializedV2'; the cliff period can never be set via this path and the guard is ineffective.",
+  "severity": "High"
+}

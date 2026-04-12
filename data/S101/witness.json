@@ -1,0 +1,5 @@
+{
+  "contract": "ProtocolParamsV2",
+  "message": "'onlyGovernance' modifier removed from 'setReserveFactor' and 'setBorrowCap'; any address can change core protocol parameters.",
+  "severity": "Critical"
+}

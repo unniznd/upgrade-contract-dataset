@@ -1,0 +1,8 @@
+{
+  "contract": "QueueV2",
+  "message": "Storage slot 0 type changed from uint256[] (dynamic array) to mapping(uint256=>uint256); array length slot is now misinterpreted as a mapping slot.",
+  "slot": "0",
+  "previousType": "uint256[]",
+  "newType": "mapping(uint256=>uint256)",
+  "severity": "Critical"
+}

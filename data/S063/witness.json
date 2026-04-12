@@ -1,0 +1,5 @@
+{
+  "contract": "GovernanceV2",
+  "message": "Function 'initializeTimelock' has no access control or initialization guard; any address can overwrite the timelock address.",
+  "severity": "Critical"
+}

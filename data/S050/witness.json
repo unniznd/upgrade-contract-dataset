@@ -1,0 +1,5 @@
+{
+  "contract": "BurnerV2",
+  "message": "Function selector 0x9dc29fac for 'burn_klmno' collides with 'burn'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

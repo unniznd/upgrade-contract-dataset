@@ -1,0 +1,5 @@
+{
+  "contract": "MultiInitV2",
+  "message": "Function 'initStep2' has no guard and no access control; any address can repeatedly overwrite the operator after upgrade.",
+  "severity": "Critical"
+}

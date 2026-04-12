@@ -1,0 +1,5 @@
+{
+  "contract": "AMMv2",
+  "message": "Function 'initialize' guards against re-initialization with 'token0 == address(0)'; passing address(0) as token0 bypasses the guard and allows re-initialization with arbitrary token1 and fee.",
+  "severity": "Critical"
+}

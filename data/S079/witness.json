@@ -1,0 +1,5 @@
+{
+  "contract": "UpgradeableV2",
+  "message": "Admin check removed from 'setImplementation'; any address can redirect delegatecall to a malicious contract.",
+  "severity": "Critical"
+}

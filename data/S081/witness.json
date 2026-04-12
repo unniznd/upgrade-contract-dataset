@@ -1,0 +1,5 @@
+{
+  "contract": "WhitelistProxyV2",
+  "message": "Target whitelist check removed from 'forward'; owner can now delegatecall into any arbitrary address, including malicious contracts.",
+  "severity": "Critical"
+}

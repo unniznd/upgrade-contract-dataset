@@ -1,0 +1,5 @@
+{
+  "contract": "UpgraderV2",
+  "message": "Function selector 0x0900f010 for 'upgrade_jklmn' collides with 'upgrade'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

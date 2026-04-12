@@ -1,0 +1,8 @@
+{
+  "contract": "ConfigV2",
+  "message": "Storage slot 0 type changed from Config struct (packed uint128,uint128) to uint256; existing packed struct data will be misread as a plain integer.",
+  "slot": "0",
+  "previousType": "Config (struct)",
+  "newType": "uint256",
+  "severity": "Critical"
+}

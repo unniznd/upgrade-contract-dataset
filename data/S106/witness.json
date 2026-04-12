@@ -1,0 +1,5 @@
+{
+  "contract": "CounterSafeV2",
+  "message": "Upgrade is safe: storage layout preserved, new pure view function 'isZero' added without modifying existing functions or state.",
+  "severity": "Low"
+}

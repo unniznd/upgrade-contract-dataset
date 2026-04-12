@@ -1,0 +1,5 @@
+{
+  "contract": "ReentrantDelegateV2",
+  "message": "Reentrancy guard removed from 'execute'; a malicious implementation can reenter the proxy via delegatecall and corrupt storage.",
+  "severity": "High"
+}

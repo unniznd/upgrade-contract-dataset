@@ -1,0 +1,5 @@
+{
+  "contract": "RewardV2",
+  "message": "Function 'reinitialize' has no version check or guard; it can be called repeatedly to reset rewardRate to any value.",
+  "severity": "High"
+}

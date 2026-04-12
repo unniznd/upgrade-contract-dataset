@@ -1,0 +1,5 @@
+{
+  "contract": "DualAuthV2",
+  "message": "Guardian check removed from 'emergencyWithdraw'; two-factor authorization reduced to single-factor, allowing owner alone to drain funds without guardian approval.",
+  "severity": "High"
+}

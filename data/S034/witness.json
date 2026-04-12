@@ -1,0 +1,8 @@
+{
+  "contract": "OracleV2",
+  "message": "New variable 'active' inserted at slot 0; existing 'price' data shifts to slot 1 and will be misread as 'active'.",
+  "slot": "0",
+  "previousType": "uint256 (price)",
+  "newType": "bool (active)",
+  "severity": "Critical"
+}

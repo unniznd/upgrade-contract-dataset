@@ -1,0 +1,5 @@
+{
+  "contract": "AirdropSafeV2",
+  "message": "Upgrade is safe: storage layout preserved, new 'batchSetClaims' function added with identical access control (onlyOwner) as the existing function.",
+  "severity": "Low"
+}

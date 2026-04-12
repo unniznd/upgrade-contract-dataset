@@ -1,0 +1,5 @@
+{
+  "contract": "CheckedDelegateV2",
+  "message": "Return value of delegatecall in 'execute' is no longer checked; failed delegatecalls silently succeed, masking errors and partial state updates.",
+  "severity": "High"
+}

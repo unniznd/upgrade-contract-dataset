@@ -1,0 +1,5 @@
+{
+  "contract": "OwnableV2",
+  "message": "Function selector 0x13af4035 for 'setOwner_abcde' collides with 'setOwner'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

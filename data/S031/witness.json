@@ -1,0 +1,8 @@
+{
+  "contract": "RegistryV2",
+  "message": "Storage slot 0 changed from uint8 (version) to address (owner); existing version data will be misinterpreted as an address.",
+  "slot": "0",
+  "previousType": "uint8",
+  "newType": "address",
+  "severity": "Critical"
+}

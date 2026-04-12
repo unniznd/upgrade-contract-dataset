@@ -1,0 +1,5 @@
+{
+  "contract": "WhitelistSafeV2",
+  "message": "Upgrade is safe: existing storage layout preserved, new 'frozen' mapping appended, new check only restricts minting (does not reduce existing permissions).",
+  "severity": "Low"
+}

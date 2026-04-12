@@ -1,0 +1,5 @@
+{
+  "contract": "InitterV2",
+  "message": "Function selector 0x4cd88b76 for 'initialize_opqrs' collides with 'initialize'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

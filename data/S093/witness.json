@@ -1,0 +1,5 @@
+{
+  "contract": "WhitelistMintV2",
+  "message": "Whitelist check removed from 'mint'; owner can now mint to any address, breaking the token distribution restriction.",
+  "severity": "High"
+}

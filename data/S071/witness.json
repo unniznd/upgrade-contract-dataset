@@ -1,0 +1,5 @@
+{
+  "contract": "CrowdfundV2",
+  "message": "Function 'initialize' sets _initialized=true after an external call to _beneficiary; a reentrant call can re-enter initialize before the flag is set, overwriting beneficiary and goal.",
+  "severity": "Critical"
+}

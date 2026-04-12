@@ -1,0 +1,5 @@
+{
+  "contract": "OperatorProxyV2",
+  "message": "'addOperator' has no access control; any address can grant itself operator rights and trigger arbitrary delegatecalls in the proxy's storage context.",
+  "severity": "Critical"
+}

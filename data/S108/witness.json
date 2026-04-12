@@ -1,0 +1,5 @@
+{
+  "contract": "VaultSafeV2",
+  "message": "Upgrade is safe: storage layout preserved, new view function 'getContractBalance' added without modifying existing state or access control.",
+  "severity": "Low"
+}

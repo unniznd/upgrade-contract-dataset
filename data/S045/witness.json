@@ -1,0 +1,8 @@
+{
+  "contract": "BridgeV2",
+  "message": "Two variables inserted before existing slots: 'paused' at slot 0 and 'feeEnabled' at slot 2; nonce, relayer, and fee shift, corrupting all stored state.",
+  "slot": "0",
+  "previousType": "uint256 (nonce)",
+  "newType": "bool (paused)",
+  "severity": "Critical"
+}

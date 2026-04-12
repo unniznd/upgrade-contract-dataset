@@ -1,0 +1,8 @@
+{
+  "contract": "PauseableV2",
+  "message": "Storage slot 0 changed from bool (paused) to address (guardian); existing paused flag data will be misread as an address.",
+  "slot": "0",
+  "previousType": "bool",
+  "newType": "address",
+  "severity": "Critical"
+}

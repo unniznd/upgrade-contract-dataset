@@ -1,0 +1,5 @@
+{
+  "contract": "TreasuryACv2",
+  "message": "Access modifier 'onlyOwner' removed from 'withdraw'; any address can now drain the contract balance.",
+  "severity": "Critical"
+}

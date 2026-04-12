@@ -1,0 +1,5 @@
+{
+  "contract": "AirdropV2",
+  "message": "Function 'initialize' uses a time-based expiry check instead of a one-time guard; 'setInitExpiry' has no access control, allowing the expiry to be reset and initialize to be called again.",
+  "severity": "Critical"
+}

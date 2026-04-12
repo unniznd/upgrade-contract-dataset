@@ -1,0 +1,5 @@
+{
+  "contract": "VaultInitV2",
+  "message": "Function 'initializeV2' lacks an initialization guard; it can be called repeatedly to overwrite withdrawLimit.",
+  "severity": "Critical"
+}

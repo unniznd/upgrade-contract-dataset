@@ -1,0 +1,5 @@
+{
+  "contract": "FeeRegistryV2",
+  "message": "Access modifier 'onlyAdmin' removed from 'setFee'; any address can now change the protocol fee.",
+  "severity": "Critical"
+}

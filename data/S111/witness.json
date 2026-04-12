@@ -1,0 +1,5 @@
+{
+  "contract": "ModifierSafeV2",
+  "message": "Upgrade is safe: storage layout and existing 'setValue' function unchanged, new modifier 'onlyPositive' and new function 'setPositiveValue' added.",
+  "severity": "Low"
+}

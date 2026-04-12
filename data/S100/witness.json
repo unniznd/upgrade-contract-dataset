@@ -1,0 +1,5 @@
+{
+  "contract": "OperatorV2",
+  "message": "Operator check removed from 'transfer'; any address can now move funds from any account with a balance.",
+  "severity": "Critical"
+}

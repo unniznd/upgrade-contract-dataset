@@ -1,0 +1,8 @@
+{
+  "contract": "RolesV2",
+  "message": "Storage slot 1 type changed from bytes32 (roleHash) to address (pendingAdmin); existing role hash data will be truncated and misread as an address.",
+  "slot": "1",
+  "previousType": "bytes32",
+  "newType": "address",
+  "severity": "Critical"
+}

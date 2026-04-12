@@ -1,0 +1,5 @@
+{
+  "contract": "TransferSafeV2",
+  "message": "Upgrade is safe: storage layout preserved, new Transfer event added to existing function without changing state logic or access control.",
+  "severity": "Low"
+}

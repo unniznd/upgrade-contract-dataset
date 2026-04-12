@@ -1,0 +1,5 @@
+{
+  "contract": "AllowanceV2",
+  "message": "Allowance check removed from 'transferFrom'; any address can transfer tokens from any account regardless of approval, breaking ERC-20 safety guarantees.",
+  "severity": "Critical"
+}

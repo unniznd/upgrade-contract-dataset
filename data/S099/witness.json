@@ -1,0 +1,5 @@
+{
+  "contract": "VaultOverrideV2",
+  "message": "'emergencyWithdraw' bypasses the withdrawLimit constraint with only owner check; owner can drain entire balance bypassing rate limiting.",
+  "severity": "High"
+}

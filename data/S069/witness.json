@@ -1,0 +1,5 @@
+{
+  "contract": "InsuranceV2",
+  "message": "Function 'initializeV2' sets owner to address(0) but does not disable the original 'initialize' function; a subsequent call to 'initialize' can restore an arbitrary owner.",
+  "severity": "High"
+}

@@ -1,0 +1,5 @@
+{
+  "contract": "RouterDelegateV2",
+  "message": "Delegatecall target changed from fixed 'trustedLib' to caller-supplied 'target'; owner can now delegatecall arbitrary contracts in the proxy's storage context.",
+  "severity": "Critical"
+}

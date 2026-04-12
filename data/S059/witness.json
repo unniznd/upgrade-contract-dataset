@@ -1,0 +1,5 @@
+{
+  "contract": "LiquidatorV2",
+  "message": "Function selector 0x5e3b7f51 for 'liquidate_defgh' collides with 'liquidate'; proxy dispatch is ambiguous.",
+  "severity": "Critical"
+}

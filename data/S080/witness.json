@@ -1,0 +1,5 @@
+{
+  "contract": "MulticallV2",
+  "message": "Selector allowlist removed from delegatecall path; owner can now call any function on the library, including destructive or state-corrupting ones.",
+  "severity": "High"
+}

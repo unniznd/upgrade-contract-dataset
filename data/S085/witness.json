@@ -1,0 +1,5 @@
+{
+  "contract": "MigratorV2",
+  "message": "Owner check removed from 'migrate'; any address can redirect the proxy to a new implementation and execute arbitrary delegatecall initialization data.",
+  "severity": "Critical"
+}

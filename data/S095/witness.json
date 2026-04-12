@@ -1,0 +1,5 @@
+{
+  "contract": "ParamTimelockV2",
+  "message": "'emergencySetRate' bypasses the timelock delay; governance can instantly change the interest rate without community review window.",
+  "severity": "High"
+}

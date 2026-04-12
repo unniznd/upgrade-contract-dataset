@@ -1,0 +1,5 @@
+{
+  "contract": "ProxyAdminV2",
+  "message": "Owner check removed from 'upgrade'; any address can point the proxy to an arbitrary implementation and execute malicious delegatecalls.",
+  "severity": "Critical"
+}
